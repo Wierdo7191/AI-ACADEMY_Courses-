@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Course Content and Flowchart</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        .container {
+            width: 90%;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        details {
+            border: 1px solid #e0e0e0;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 20px;
+            background-color: #f9f9f9;
+            transition: background-color 0.3s ease;
+        }
+        details:hover {
+            background-color: #f0f8ff;
+        }
+        details details {
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+        summary {
+            font-weight: bold;
+            font-size: 1.2em;
+            cursor: pointer;
+            outline: none;
+            color: #34495e;
+            list-style: none;
+            position: relative;
+            padding-left: 25px;
+        }
+        summary::-webkit-details-marker {
+            display: none;
+        }
+        summary:before {
+            content: "▶";
+            position: absolute;
+            left: 0;
+            font-size: 0.8em;
+            transition: transform 0.2s;
+        }
+        details[open] > summary:before {
+            content: "▼";
+        }
+        .content-box {
+            padding: 10px;
+            border-left: 3px solid #3498db;
+            padding-left: 15px;
+            margin-top: 10px;
+        }
+        .flow-block {
+            padding: 10px;
+            margin-top: 10px;
+            border-left: 3px solid #2980b9;
+            padding-left: 15px;
+        }
+        .flow-item {
+            margin-bottom: 10px;
+        }
+        ul {
+            list-style-type: none;
+            padding-left: 20px;
+        }
+        p {
+            margin: 5px 0;
+            font-size: 0.95em;
+            color: #555;
+            padding-left: 10px;
+        }
+        .media-placeholder {
+            margin: 20px 0;
+            text-align: center;
+            border: 1px dashed #ccc;
+            padding: 20px;
+            background-color: #fafafa;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>AI Course Content and Flowchart</h1>
+
+    <div class="container">
+
+        <details>
+            <summary>Artificial Intelligence</summary>
+            <div class="content-box">
+                <p>This phase covers the foundational and applied areas of AI.</p>
+                
+                <details>
+                    <summary>Machine Learning</summary>
+                    <div class="content-box">
+                        <p>This is divided into three learning paradigms.</p>
+                        <details>
+                            <summary>Supervised Learning</summary>
+                            <div class="content-box">
+                                <p>This involves training models on labeled data.</p>
+                                <ul>
+                                    <li><b>Regression Models:</b> Models used to predict continuous numerical values based on input data. They find the relationship between independent variables and a dependent variable.</li>
+                                    <li><b>Classification Models:</b> Algorithms that predict a categorical class label for a given input. Examples include Logistic Regression and Support Vector Machines.</li>
+                                    <li><b>Ensemble Methods:</b> Techniques that combine multiple machine learning models to improve overall performance and robustness. Examples include Random Forest and Gradient Boosting.</li>
+                                </ul>
+                                <div class="media-placeholder">
+                                    <p>Placeholder for graphs or images related to supervised learning (e.g., a regression line graph, a classification boundary plot).</p>
+                                </div>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>Unsupervised Learning</summary>
+                            <div class="content-box">
+                                <p>This focuses on finding patterns in unlabeled data.</p>
+                                <ul>
+                                    <li><b>Clustering:</b> The process of grouping a set of objects in such a way that objects in the same group are more similar to each other than to those in other groups. K-Means is a common algorithm.</li>
+                                    <li><b>Dimensionality Reduction:</b> Techniques to reduce the number of random variables under consideration by obtaining a set of principal variables. Principal Component Analysis (PCA) is a key method.</li>
+                                    <li><b>Anomaly Detection:</b> The identification of rare items, events, or observations that raise suspicion by differing significantly from the majority of the data.</li>
+                                </ul>
+                                <div class="media-placeholder">
+                                    <p>Placeholder for graphics showing data points being clustered or a 3D dataset being reduced to 2D.</p>
+                                </div>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>Reinforcement Learning</summary>
+                            <div class="content-box">
+                                <p>This involves agents learning through rewards and penalties.</p>
+                                <ul>
+                                    <li><b>Value Methods:</b> Algorithms that learn a value function, which estimates how good it is for an agent to be in a certain state. Q-learning is a classic example.</li>
+                                    <li><b>Policy Methods:</b> Algorithms that directly learn a policy, which is a mapping from states to actions, to maximize rewards. Policy Gradient methods are a core part of this.</li>
+                                    <li><b>Multi-Agent RL:</b> A subfield of reinforcement learning that studies the behavior of multiple independent or cooperative agents in a shared environment.</li>
+                                </ul>
+                                <div class="media-placeholder">
+                                    <p>Placeholder for a flowchart or diagram of an agent-environment interaction loop.</p>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>NLP</summary>
+                    <div class="content-box">
+                        <p>This field deals with the interaction between computers and human language.</p>
+                        <details>
+                            <summary>Foundations</summary>
+                            <div class="content-box">
+                                <ul>
+                                    <li><b>Tokenization:</b> The process of breaking a text into smaller units called tokens, which can be words, phrases, or symbols.</li>
+                                    <li><b>Embeddings:</b> A representation of text data where words or phrases are mapped to vectors of real numbers. This allows algorithms to process them more effectively.</li>
+                                    <li><b>Language Modeling:</b> The task of assigning a probability to a sequence of words. It is fundamental to many NLP applications, including translation and speech recognition.</li>
+                                </ul>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>Tasks</summary>
+                            <div class="content-box">
+                                <ul>
+                                    <li><b>Sentiment Analysis:</b> The process of computationally identifying and categorizing opinions expressed in a piece of text to determine if the writer's attitude is positive, negative, or neutral.</li>
+                                    <li><b>Summarization:</b> The task of creating a coherent and concise summary of a larger text document. This can be extractive or abstractive.</li>
+                                    <li><b>Translation:</b> The automated process of converting text or speech from one language to another. Modern methods use neural networks for highly accurate results.</li>
+                                </ul>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>LLMs</summary>
+                            <div class="content-box">
+                                <ul>
+                                    <li><b>Pretraining:</b> The initial phase of training a large language model on a massive corpus of text data, allowing it to learn general language patterns and knowledge.</li>
+                                    <li><b>Fine-Tuning:</b> The process of further training a pretrained model on a smaller, task-specific dataset to adapt it for a particular application, such as sentiment analysis or question answering.</li>
+                                    <li><b>Prompt Engineering:</b> The art and science of crafting inputs (prompts) to get the desired output from a language model, optimizing its performance on a specific task.</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Computer Vision</summary>
+                    <div class="content-box">
+                        <p>This area focuses on enabling computers to "see" and interpret visual data.</p>
+                        <details>
+                            <summary>Image Tasks</summary>
+                            <div class="content-box">
+                                <ul>
+                                    <li><b>Classification:</b> The task of assigning a single label to an image, such as "cat" or "dog."</li>
+                                    <li><b>Object Detection:</b> The task of identifying and localizing objects within an image by drawing a bounding box around them.</li>
+                                    <li><b>Segmentation:</b> The process of partitioning a digital image into multiple segments, often to identify objects or boundaries.</li>
+                                </ul>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>Video Tasks</summary>
+                            <div class="content-box">
+                                <ul>
+                                    <li><b>Action Recognition:</b> The task of identifying human actions from video clips.</li>
+                                    <li><b>Tracking:</b> The process of locating a moving object or multiple objects over time in a video.</li>
+                                    <li><b>Video Captioning:</b> The task of automatically generating a natural language description for the content of a video.</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Robotics</summary>
+                    <div class="content-box">
+                        <p>The course explores how AI is applied in robotics.</p>
+                        <details>
+                            <summary>Perception</summary>
+                            <div class="content-box">
+                                <ul>
+                                    <li><b>Sensor Fusion:</b> The process of combining data from multiple sensors to achieve a more accurate and reliable understanding of the environment.</li>
+                                    <li><b>SLAM:</b> Simultaneous Localization and Mapping, a computational problem of constructing or updating a map of an unknown environment while simultaneously keeping track of an agent's location within it.</li>
+                                </ul>
+                            </div>
+                        </details>
+                        <details>
+                            <summary>Control</summary>
+                            <div class="content-box">
+                                <ul>
+                                    <li><b>Path Planning:</b> The process of finding a sequence of movements for a robot to get from a start position to a goal position.</li>
+                                    <li><b>Motor Control:</b> The process of a robot's brain telling its motors what to do, translating higher-level commands into low-level physical movements.</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                </details>
+            </div>
+        </details>
+
+        <details>
+            <summary>Deep Learning</summary>
+            <div class="content-box">
+                <p>This phase dives into a subset of machine learning that uses neural networks.</p>
+                <details>
+                    <summary>Neural Networks</summary>
+                    <div class="content-box">
+                        <ul>
+                            <li><b>Architectures:</b> MLP, CNN, RNN, and the Transformer.</li>
+                            <li><b>Advanced:</b> Residual Networks and Mobile Architectures.</li>
+                        </ul>
+                    </div>
+                </details>
+                <details>
+                    <summary>Generative Models</summary>
+                    <div class="content-box">
+                        <ul>
+                            <li><b>GANs:</b> Includes different types like DCGAN, CycleGAN, and StyleGAN.</li>
+                            <li><b>VAEs:</b> Covers the VAE Basics and Beta-VAE.</li>
+                            <li><b>Diffusion:</b> Topics are Denoising Diffusion and Latent Diffusion.</li>
+                        </ul>
+                    </div>
+                </details>
+                <details>
+                    <summary>Training</summary>
+                    <div class="content-box">
+                        <ul>
+                            <li><b>Optimization:</b> Covers Loss Functions and Regularization.</li>
+                            <li><b>Techniques:</b> Includes Mixed Precision and Distributed Training.</li>
+                        </ul>
+                    </div>
+                </details>
+                <details>
+                    <summary>Deployment</summary>
+                    <div class="content-box">
+                        <ul>
+                            <li><b>Serving:</b> ONNX, TensorRT, and Model Distillation.</li>
+                        </ul>
+                    </div>
+                </details>
+            </div>
+        </details>
+
+        <details>
+            <summary>Data Science</summary>
+            <div class="content-box">
+                <p>This phase covers the process of collecting, cleaning, and analyzing data.</p>
+                <details>
+                    <summary>Data Lifecycle</summary>
+                    <div class="content-box">
+                        <ul>
+                            <li><b>Collection:</b> Methods for gathering data, such as using APIs, Web Scraping, and Sensor/IoT data.</li>
+                            <li><b>Cleaning:</b> Techniques for preparing data, including handling Missing Values, Outliers, and Feature Engineering.</li>
+                            <li><b>Visualization:</b> Using tools like Matplotlib, Seaborn, Plotly, and creating Dashboards.</li>
+                        </ul>
+                    </div>
+                </details>
+                <details>
+                    <summary>Foundations</summary>
+                    <div class="content-box">
+                        <ul>
+                            <li><b>Statistics:</b> Core statistical concepts like Hypothesis Testing, ANOVA, and Regression Analysis.</li>
+                            <li><b>Big Data:</b> Technologies for handling large datasets, such as Hadoop, Spark, and Kafka.</li>
+                        </ul>
+                    </div>
+                </details>
+            </div>
+        </details>
+        
+        <details>
+            <summary>Programming for AI</summary>
+            <div class="content-box">
+                <p>This phase details the programming languages and development tools used in AI.</p>
+                <details>
+                    <summary>Languages & Tools</summary>
+                    <div class="content-box">
+                        <ul>
+                            <li><b>Python:</b> This section covers Basics like Syntax and Data Structures, as well as key Libraries such as NumPy, Pandas, Scikit-Learn, PyTorch, and TensorFlow.</li>
+                            <li><b>Other Languages:</b> The document mentions C++ and Java with specific topics like CUDA and Weka.</li>
+                            <li><b>Dev Tools:</b> Covers essential development practices, including Git, CI/CD, and Containers.</li>
+                            <li><b>APIs & Web:</b> This includes frameworks like Flask, FastAPI, and gRPC.</li>
+                        </ul>
+                    </div>
+                </details>
+            </div>
+        </details>
+
+        <details>
+            <summary>Mathematics for AI</summary>
+            <div class="content-box">
+                <p>This phase focuses on the mathematical foundations required for AI.</p>
+                <details>
+                    <summary>Core Concepts</summary>
+                    <div class="content-box">
+                        <ul>
+                            <li><b>Linear Algebra:</b> Topics are Vectors, Matrices, Eigenvalues, and SVD.</li>
+                            <li><b>Probability & Statistics:</b> This includes Distributions, Bayes' Theorem, and Markov Chains.</li>
+                            <li><b>Calculus:</b> The document lists Derivatives, Integrals, and Gradients.</li>
+                            <li><b>Optimization:</b> This covers Gradient Descent, Stochastic Methods, and Convex Optimization.</li>
+                        </ul>
+                    </div>
+                </details>
+            </div>
+        </details>
+
+        <details>
+            <summary>AI Infrastructure & MLOps</summary>
+            <div class="content-box">
+                <p>This phase deals with the operational aspects of building and maintaining AI systems.</p>
+                <details>
+                    <summary>Operations</summary>
+                    <div class="content-box">
+                        <ul>
+                            <li><b>Cloud Platforms:</b> The document mentions major cloud vendors like AWS, GCP, and Azure.</li>
+                            <li><b>MLOps:</b> This includes topics like CI/CD for ML, Model Registry, and Monitoring.</li>
+                            <li><b>Containers:</b> Key technologies include Docker, Kubernetes, and Helm.</li>
+                            <li><b>Pipelines:</b> The document lists tools like Airflow, Kubeflow, and MLflow.</li>
+                            <li><b>Data Storage:</b> This includes concepts like Data Lakes, Data Warehouses, and Feature Stores.</li>
+                        </ul>
+                    </div>
+                </details>
+            </div>
+        </details>
+
+        <details>
+            <summary>Ethics, Security, & Interaction</summary>
+            <div class="content-box">
+                <p>This phase covers the ethical, security, and human-centered aspects of AI.</p>
+                <details>
+                    <summary>Ethics & AI Governance</summary>
+                    <div class="content-box">
+                        <ul>
+                            <li><b>Fairness:</b> Discusses topics like Bias Detection and Mitigation Techniques.</li>
+                            <li><b>Transparency:</b> Covers methods like Explainability Methods and Model Cards.</li>
+                            <li><b>Privacy:</b> Topics are Differential Privacy and Federated Learning.</li>
+                            <li><b>Regulation:</b> Includes major regulations like GDPR, CCPA, and the AI Act.</li>
+                        </ul>
+                    </div>
+                </details>
+                <details>
+                    <summary>AI Security</summary>
+                    <div class="content-box">
+                        <ul>
+                            <li><b>Adversarial:</b> Covers methods like FGSM and PGD used to create adversarial attacks on models, as well as Defense Methods to counter them.</li>
+                            <li><b>Robustness:</b> Explores techniques like Certifiable Robustness and Randomized Smoothing.</li>
+                            <li><b>Privacy-Preserving:</b> This covers techniques like Secure Multi-Party Computation and Homomorphic Encryption.</li>
+                            <li><b>Deployment Security:</b> This includes Secrets Management and Model Watermarking.</li>
+                        </ul>
+                    </div>
+                </details>
+                <details>
+                    <summary>Human-AI Interaction</summary>
+                    <div class="content-box">
+                        <ul>
+                            <li><b>Chatbots:</b> Covers underlying technologies like Dialog Management, Intent Recognition, and Slot Filling.</li>
+                            <li><b>Voice Assistants:</b> Discusses technologies like ASR and TTS.</li>
+                            <li><b>HCI Design:</b> Explores principles of designing user experiences for AI, including UX for AI, Accessibility, and Explainable Interfaces.</li>
+                            <li><b>AR/VR:</b> This covers Spatial Mapping and Interaction Models.</li>
+                        </ul>
+                    </div>
+                </details>
+            </div>
+        </details>
+        
+        <details>
+            <summary>AI in Industries</summary>
+            <div class="content-box">
+                <p>This section provides a glimpse into the diverse applications of AI across various sectors.</p>
+                <ul>
+                    <li><b>Finance:</b> Topics include Fraud Detection, Credit Scoring, and Algorithmic Trading.</li>
+                    <li><b>Healthcare:</b> Discusses uses such as Medical Imaging, Predictive Diagnostics, and Genomics.</li>
+                    <li><b>Education:</b> Topics are Adaptive Learning, EdTech Analytics, and AI Tutors.</li>
+                    <li><b>Marketing:</b> Covers Recommendation Systems, Customer Segmentation, and Personalization.</li>
+                    <li><b>Manufacturing:</b> Includes Predictive Maintenance, Robotics, and Supply Chain Optimization.</li>
+                    <li><b>Transport:</b> Covers Autonomous Vehicles and Route Optimization.</li>
+                    <li><b>Gaming:</b> Explores Procedural Content and Game AI.</li>
+                </ul>
+            </div>
+        </details>
+        
+        <details>
+            <summary>Tools & Platforms</summary>
+            <div class="content-box">
+                <p>This phase lists various tools and platforms used in AI development.</p>
+                <ul>
+                    <li><b>Frameworks:</b> Key frameworks are TensorFlow, PyTorch, JAX, and ONNX.</li>
+                    <li><b>Data Tools:</b> This includes Pandas, Dask, and Spark.</li>
+                    <li><b>Visualization:</b> Tools are Matplotlib, Plotly, and Tableau.</li>
+                    <li><b>AutoML:</b> This covers automated machine learning tools like Auto-sklearn, TPOT, and H2O.ai.</li>
+                    <li><b>Collaboration:</b> The document lists GitHub, GitLab, and JupyterHub.</li>
+                    <li><b>Experimentation:</b> This includes tools for tracking experiments like Weights & Biases, TensorBoard, and MLflow.</li>
+                </ul>
+            </div>
+        </details>
+        
+        <details>
+            <summary>Capstone Projects</summary>
+            <div class="content-box">
+                <p>This phase outlines various project types for a final course.</p>
+                <ul>
+                    <li><b>Project Types:</b> The document lists several project ideas, including building a full End-to-End ML pipeline, a Computer Vision image classifier with deployment, an NLP text summarizer, a Robotics navigation stack, and a Time Series forecasting system.</li>
+                </ul>
+            </div>
+        </details>
+
+    </div>
+
+</body>
+</html>
